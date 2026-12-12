@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kim Jong-un y un mensaje desafiante - Nexo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .navbar-brand { font-family: 'Playfair Display', serif; letter-spacing: 2px; }
+    </style>
+</head>
+<body class="bg-light">
+
+    <!-- Header / Navbar fijo -->
+    <!-- bg-nexo-principal: Clase personalizada para el color azul oscuro del diario -->
+    <nav class="navbar navbar-expand-lg bg-nexo-principal navbar-dark sticky-top">
+        <div class="container">
+            <!-- fs-1: Tamaño de fuente grande responsivo -->
+            <a class="navbar-brand mx-auto fs-1" href="../index.html">NEXO</a>
+            <!-- Botón de Contacto en páginas de noticias -->
+            <button type="button" class="btn btn-outline-light ms-2" data-bs-toggle="modal" data-bs-target="#modalContacto">
+                Contacto
+            </button>
+        </div>
+    </nav>
+
+    <!-- Artículo principal -->
+    <!-- container: Centra el contenido y añade márgenes laterales responsivos -->
+    <!-- my-5: Margen vertical (top/bottom) de 5 unidades -->
+    <article class="container my-5 bg-white p-3 p-md-5 rounded shadow-sm">
+        <!-- justify-content-center: Centra la fila de contenido -->
+        <div class="row justify-content-center">
+            <!-- col-lg-10: Ocupa 10 de 12 columnas en pantallas grandes para mejor legibilidad -->
+            <div class="col-lg-10">
+                <!-- categoria-noticia: Estilo para resaltar la sección del artículo -->
+                <!-- text-nexo-importante: Color rojo personalizado del diario -->
+                <span class="categoria-noticia text-nexo-importante">Internacional</span>
+                <!-- display-3: Título muy grande que se ajusta automáticamente en móviles -->
+                <!-- titulo-noticia: Fuente serif y negrita personalizada -->
+                <h1 class="titulo-noticia display-3 mb-4">Mensaje desafiante de Kim Jong-un</h1>
+                
+                <!-- w-100: Asegura que la imagen ocupe todo el ancho disponible -->
+                <img src="https://www.lanacion.com.ar/resizer/v2/kim-con-el-rifle-automatico-que-le-regalo-N4PXKRI3YRBMJHK64TZPHOJWBI.JPG?auth=4cf64393811e404031811b4e013c4fcf7b48c58aebd8b9f3032624e403050026&width=800&height=500&quality=70&smart=true" class="img-fluid rounded mb-4 w-100" alt="Kim Jong-un">
+                
+                <!-- fs-5: Tamaño de fuente ligeramente superior al estándar para lectura cómoda -->
+                <!-- lh-lg: Interlineado grande (line-height) para mejorar la legibilidad -->
+                <!-- contenido-noticia: Color de texto suavizado para lectura prolongada -->
+                <div class="contenido-noticia fs-5 lh-lg">
+                    <p class="fw-bold">El líder norcoreano supervisó una nueva exhibición de poder militar, enviando una clara señal a la comunidad internacional.</p>
+                    <p>Corea del Norte llevó a cabo un desfile militar a gran escala para conmemorar el aniversario de sus fuerzas armadas. Durante el evento, Kim Jong-un posó con nuevo armamento táctico y reafirmó su compromiso con el desarrollo del programa nuclear de su país.</p>
+                    <p>Los analistas internacionales advierten que este gesto incrementa las tensiones en la región de Asia-Pacífico. "Estamos presenciando una aceleración en la capacidad ofensiva de Pyongyang", señalaron expertos en seguridad tras analizar las imágenes del evento.</p>
+                    <!-- blockquote con utilidades de borde de Bootstrap -->
+                    <blockquote class="border-start border-4 border-nexo-importante ps-4 my-4 fst-italic">
+                        "La paz solo se garantiza mediante una fuerza militar abrumadora y disuasiva."
+                    </blockquote>
+                    <p>Mientras tanto, la ONU y diversos países occidentales han expresado su preocupación y estudian la posibilidad de imponer nuevas sanciones económicas al régimen norcoreano para frenar su escalada armamentista.</p>
+                </div>
+
+                <!-- border-top: Línea superior divisoria -->
+                <!-- pt-4: Padding top de 4 unidades -->
+                <div class="mt-5 border-top pt-4">
+                    <!-- btn-nexo: Botón personalizado con los colores de marca -->
+                    <a href="../index.html" class="btn btn-nexo">Volver al inicio</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- pie-pagina: Estilo de footer personalizado -->
+    <footer class="pie-pagina mt-5">
+        <div class="container text-center">
+            <!-- fs-1: Mantiene el tamaño del logo en el footer -->
+            <h2 class="navbar-brand text-white fs-1">NEXO</h2>
+            <p>&copy; 2026 Diario NEXO. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Pop-up (Modal) de Contacto -->
+    <div class="modal fade" id="modalContacto" tabindex="-1" aria-labelledby="modalContactoLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-white shadow-lg">
+                <!-- modal-header: bg-primary para the color principal de Bootstrap -->
+                <div class="modal-header bg-primary text-white border-0">
+                    <!-- titulo-principal: Fuente serif personalizada para el título del modal -->
+                    <h5 class="modal-title titulo-principal" id="modalContactoLabel">Contáctanos</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4 bg-light">
+                    <!-- Nuevo formulario de Bootstrap solicitado -->
+                    <form class="row g-3 needs-validation" novalidate> 
+                        <div class="col-md-6"> 
+                            <label for="validationCustom01" class="form-label">Nombre</label> 
+                            <input type="text" class="form-control" id="validationCustom01" placeholder="Ej: Juan" required> 
+                            <div class="valid-feedback"> 
+                                ¡Se ve bien! 
+                            </div> 
+                            <div class="invalid-feedback">
+                                Por favor, ingresa tu nombre.
+                            </div>
+                        </div> 
+                        <div class="col-md-6"> 
+                            <label for="validationCustom02" class="form-label">Apellido</label> 
+                            <input type="text" class="form-control" id="validationCustom02" placeholder="Ej: Pérez" required> 
+                            <div class="valid-feedback"> 
+                                ¡Se ve bien! 
+                            </div> 
+                            <div class="invalid-feedback">
+                                Por favor, ingresa tu apellido.
+                            </div>
+                        </div> 
+                        <div class="col-md-6"> 
+                            <label for="validationCustomUsername" class="form-label">Nombre de usuario</label> 
+                            <div class="input-group has-validation"> 
+                                <span class="input-group-text" id="inputGroupPrepend">@</span> 
+                                <input type="text" class="form-control" id="validationCustomUsername" aria-describedby="inputGroupPrepend" placeholder="usuario123" required> 
+                                <div class="invalid-feedback"> 
+                                    Por favor, elige un nombre de usuario. 
+                                </div> 
+                            </div> 
+                        </div> 
+                        <div class="col-md-12"> 
+                            <label for="validationCustomEmail" class="form-label">Correo electrónico</label> 
+                            <input type="email" class="form-control" id="validationCustomEmail" placeholder="ejemplo@correo.com" required> 
+                            <div class="invalid-feedback"> 
+                                Por favor, ingresa un correo electrónico válido. 
+                            </div> 
+                        </div> 
+                        <div class="col-12"> 
+                            <div class="form-check"> 
+                                <input class="form-check-input" type="checkbox" value="" id="invalidCheck" required> 
+                                <label class="form-check-label" for="invalidCheck"> 
+                                    Acepto los términos y condiciones 
+                                </label> 
+                                <div class="invalid-feedback"> 
+                                    Debes aceptar antes de enviar. 
+                                </div> 
+                            </div> 
+                        </div> 
+                        <div class="col-12 text-end"> 
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                            <button class="btn btn-primary" type="submit">Enviar formulario</button> 
+                        </div> 
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Script minimalista para validación de Bootstrap -->
+    <script>
+        (function () {
+            'use strict'
+            var forms = document.querySelectorAll('.needs-validation')
+            Array.prototype.slice.call(forms).forEach(function (form) {
+                form.addEventListener('submit', function (event) {
+                    if (!form.checkValidity()) {
+                        event.preventDefault()
+                        event.stopPropagation()
+                    }
+                    form.classList.add('was-validated')
+                }, false)
+            })
+        })()
+    </script>
+</body>
+</html>

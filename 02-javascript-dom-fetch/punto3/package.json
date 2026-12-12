@@ -1,0 +1,13 @@
+{
+  "name": "tp-js-punto3",
+  "version": "1.0.0",
+  "description": "Servidor independiente para Punto 3: Buscador por Coincidencia",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

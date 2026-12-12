@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexo - Diario Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- El encabezado con la fecha, redes y el logo gigante -->
+    <header>
+        <div class="encabezado-superior">
+            <span class="fecha">Jueves, 19 de Marzo, 2026</span>
+            <div class="iconos-sociales">
+                <a href="https://www.facebook.com/lanacion" target="_blank">FB</a>
+                <a href="https://twitter.com/lanacion" target="_blank">TW</a>
+                <a href="https://www.instagram.com/lanacioncom" target="_blank">IG</a>
+            </div>
+        </div>
+        <div class="contenedor-logo">
+            <h1>NEXO</h1>
+            <p class="eslogan">Información que nos conecta</p>
+        </div>
+        <!-- Menú de navegación principal -->
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#economia">Economía</a></li>
+                <li><a href="#mundo">Política & Mundo</a></li>
+                <li><a href="#sociedad">Sociedad & Deportes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- La barrita de "Último Momento" que se queda pegada arriba al bajar -->
+    <div class="noticias-urgentes">
+        <span class="etiqueta-urgente">ÚLTIMO MOMENTO</span>
+        <div class="marquesina">
+            <p>Luis Caputo participa en un evento clave sobre el futuro económico... | Tensión en Medio Oriente tras
+                nuevos bombardeos... | Trump analiza nuevas medidas arancelarias... | El seleccionado nacional se
+                entrena de cara a las eliminatorias...</p>
+        </div>
+    </div>
+
+    <main class="contenedor">
+
+        <!-- Sección de Economía: Usamos una cuadrícula de 3 noticias (1 grande y 2 chicas) -->
+        <section id="economia" class="titulo-seccion">
+            <h2>Economía & Finanzas</h2>
+        </section>
+        <section class="cuadricula-principal">
+
+            <article class="tarjeta-noticia noticia-grande">
+                <a href="html/caputo-noticia.html">
+                    <div class="contenedor-imagen">
+                        <img src="https://www.lanacion.com.ar/resizer/v2/el-ministro-de-economia-luis-caputo-participo-del-TBUVNKPA3JFZ3NCCGM4WFZGIB4.jpeg?auth=c0dc8f475796ff1cea446589e292f4492bba479e5b88e22d09b4a2d3beb2defc&width=880&height=586&quality=70&smart=true"
+                            alt="Luis Caputo">
+                    </div>
+                    <div class="contenido">
+                        <span class="categoria">ECONOMÍA</span>
+                        <h2>Luis Caputo: "Estamos en el camino correcto para la estabilidad"</h2>
+                        <p>El ministro de Economía participó de un foro donde analizó la situación actual y las
+                            proyecciones
+                            para el segundo semestre del año.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="tarjeta-noticia noticia-secundaria-arriba">
+                <a href="html/importaciones-noticia.html">
+                    <div class="contenedor-imagen">
+                        <img src="https://www.lanacion.com.ar/resizer/v2/hubo-una-gran-baja-de-importaciones-en-4PPDSCJBMJGRHGOEFLSRGRQMTA.jpg?auth=faab63d91edf6571e6d9a528075e15ff9f989221067c5fef03e78fda39442999&width=880&height=586&quality=70&smart=true"
+                            alt="Importaciones">
+                    </div>
+                    <div class="contenido">
+                        <span class="categoria">MERCADOS</span>
+                        <h3>Fuerte caída en las importaciones</h3>
+                        <p>Los últimos datos oficiales muestran una reducción significativa en el ingreso de bienes de
+                            capital.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="tarjeta-noticia noticia-secundaria-abajo">
+                <a href="html/aranceles-noticia.html">
+                    <div class="contenedor-imagen">
+                        <img src="https://www.lanacion.com.ar/resizer/v2/guerra-comercial-de-aranceles-entre-estados-LAX2ZZUIFBBUPHYHMCY4S5YZSY.JPG?auth=600aded0fda972d77b40df3988291e8c9d82d0f7a419bdcc04b23000fc3874be&width=880&height=586&quality=70&smart=true"
+                            alt="Guerra Comercial">
+                    </div>
+                    <div class="contenido">
+                        <span class="categoria">GLOBAL</span>
+                        <h3>Alerta por la guerra de aranceles</h3>
+                        <p>Nuevas tensiones comerciales entre las principales potencias mundiales sacuden los mercados
+                            globales.</p>
+                    </div>
+                </a>
+            </article>
+        </section>
+
+        <!-- Sección de Política y Mundo: Misma estructura de cuadrícula -->
+        <section id="mundo" class="titulo-seccion">
+            <h2>Política & Mundo</h2>
+        </section>
+        <section class="cuadricula-principal">
+
+            <article class="tarjeta-noticia noticia-grande">
+                <a href="html/trump-noticia.html">
+                    <div class="contenedor-imagen">
+                        <img src="https://www.lanacion.com.ar/resizer/v2/el-presidente-de-estados-unidos-donald-trump-5FMONNSOERFTXE5SZBFUOYTUKI.JPG?auth=8ef1090c8821426154067a7b410bc2eaee5e43eefdfcc057ac4eaa16f72051a9&width=880&height=586&quality=70&smart=true"
+                            alt="Donald Trump">
+                    </div>
+                    <div class="contenido">
+                        <span class="categoria">POLÍTICA</span>
+                        <h2>Donald Trump redefine la agenda exterior</h2>
+                        <p>El presidente de Estados Unidos anunció cambios estratégicos que impactarán en la
+                            relación
+                            con
+                            sus aliados europeos.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="tarjeta-noticia noticia-secundaria-arriba">
+                <a href="html/medio-oriente-noticia.html">
+                    <div class="contenedor-imagen">
+                        <img src="https://media.ambito.com/p/36ff84faa79a7871e69058ef071cde61/adjuntos/239/imagenes/043/208/0043208711/993x559/619x224:639x244/guerra-medio-oriente-arabia-saudita-bombardeo-petroleo.jpg"
+                            alt="Medio Oriente">
+                    </div>
+                    <div class="contenido">
+                        <span class="categoria">INTERNACIONAL</span>
+                        <h3>Escalada de violencia en Medio Oriente</h3>
+                        <p>Nuevos bombardeos en zonas estratégicas elevan la preocupación de la comunidad
+                            internacional.
+                        </p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="tarjeta-noticia noticia-secundaria-abajo">
+                <a href="html/adorni-noticia.html">
+                    <div class="contenedor-imagen">
+                        <img src="https://www.lanacion.com.ar/resizer/v2/manuel-6EAQLHGILFFUVGRC6VNIOIDE5A.JPG?auth=0cddf45247d0ea57df6e716aaa2ca03bb58cb90b6d08d9f72b2858f11777e8b7&width=880&height=586&quality=70&smart=true"
+                            alt="Manuel Adorni">
+                    </div>
+                    <div class="contenido">
+                        <span class="categoria">GOBIERNO</span>
+                        <h3>Adorni: "No hay marcha atrás con las reformas"</h3>
+                        <p>El vocero presidencial ratificó el rumbo del gobierno ante los cuestionamientos de la
+                            oposición.
+                        </p>
+                    </div>
+                </a>
+            </article>
+        </section>
+
+        <!-- Sección de Sociedad y Deportes: Aquí usamos una cuadrícula simple de 4 noticias iguales -->
+        <section id="sociedad" class="titulo-seccion">
+            <h2>Sociedad & Deportes</h2>
+        </section>
+        <div class="cuadricula-pequena">
+            <article class="tarjeta-pequena">
+                <a href="html/rueda-noticia.html">
+                    <div class="imagen-pequena">
+                        <img src="https://www.lanacion.com.ar/resizer/v2/asi-sera-la-rueda-de-buenos-aires-en-puerto-ECAPZFVZKVDHTK3XJNIQQFYVFM.jpg?auth=26cd5ec81c221c03e39664a3a34a859394fd87e9c1cba667c68e638b33d5d5a3&width=880&height=586&quality=70&smart=true"
+                            alt="Puerto Madero">
+                    </div>
+                    <div class="contenido-pequeno">
+                        <span class="categoria">CIUDAD</span>
+                        <h4>La nueva rueda gigante de Puerto Madero</h4>
+                    </div>
+                </a>
+            </article>
+            <article class="tarjeta-pequena">
+                <a href="html/afa-noticia.html">
+                    <div class="imagen-pequena">
+                        <img src="https://www.lanacion.com.ar/resizer/v2/segun-un-documento-que-vio-la-nacion-la-afa-de-25QVYBCPPZEDXJHKCLY4XHGEYM.jpg?auth=5a4874d3c86d12d24c88630d5ccb53c3e2df000aa0b937bb7639dfcea498a018&width=880&height=586&quality=70&smart=true"
+                            alt="AFA">
+                    </div>
+                    <div class="contenido-pequeno">
+                        <span class="categoria">DEPORTES</span>
+                        <h4>Conflicto en puerta entre la AFA y el Gobierno</h4>
+                    </div>
+                </a>
+            </article>
+            <article class="tarjeta-pequena">
+                <a href="html/tagliafico-noticia.html">
+                    <div class="imagen-pequena">
+                        <img src="https://www.lanacion.com.ar/resizer/v2/nicolas-tagliafico-sufrio-el-partido-jugando-como-AHDF56DVSBFPXIKEY7L34IVFSA.JPG?auth=f781ddad24f2b163c629000f863b1570fe473179b45d1065b2f1eb3f1fe26fe2&width=880&height=586&quality=70&smart=true"
+                            alt="Tagliafico">
+                    </div>
+                    <div class="contenido-pequeno">
+                        <span class="categoria">FÚTBOL</span>
+                        <h4>Tagliafico y su presente en la Selección</h4>
+                    </div>
+                </a>
+            </article>
+            <article class="tarjeta-pequena">
+                <a href="html/libros-noticia.html">
+                    <div class="imagen-pequena">
+                        <img src="https://www.lanacion.com.ar/resizer/v2/las-librerias-venden-menos-ejemplares-desde-APXY2J7Y25DPLLAWSSDO2YOFWQ.jpg?auth=277b348b21bdfb4b6c8dc8a87915fb77d02790d37d9e64fa8c9a3a796ad2a2a2&width=880&height=586&quality=70&smart=true"
+                            alt="Librerías">
+                    </div>
+                    <div class="contenido-pequeno">
+                        <span class="categoria">CULTURA</span>
+                        <h4>Preocupación por la baja venta de libros</h4>
+                    </div>
+                </a>
+            </article>
+        </div>
+    </main>
+
+    <!-- El pie de página con el contacto directo a WhatsApp -->
+    <footer>
+        <div class="contenido-footer">
+            <div class="logo-footer">
+                <h2>NEXO</h2>
+                <p>El diario digital que nos une.</p>
+            </div>
+            <div class="enlaces-footer">
+                <ul>
+                    <li><a href="https://wa.me/5492233052029" target="_blank">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="suscripcion-footer">
+                <p>¿Tienes una noticia? Cuéntanos.</p>
+                <a href="https://wa.me/5492233052029" target="_blank" class="boton-contacto-footer">Enviar mensaje</a>
+            </div>
+        </div>
+        <div class="pie-inferior">
+            <p>&copy; 2026 Nexo. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

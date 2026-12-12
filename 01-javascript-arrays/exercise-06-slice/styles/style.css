@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono&display=swap');
+
+:root {
+    --bg-main: #0F172A;
+    --bg-gradient: radial-gradient(circle at top right, #1e1b4b, #0f172a 50%);
+    --bg-card: rgba(30, 41, 59, 0.7);
+    --accent: #6366F1;
+    --accent-glow: rgba(99, 102, 241, 0.4);
+    --success: #22C55E;
+    --success-glow: rgba(34, 197, 94, 0.3);
+    --warning: #F59E0B;
+    --text-main: #F8FAFC;
+    --text-muted: #CBD5E1; /* Lightened for better visibility */
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --reset-btn-bg: rgba(255, 255, 255, 0.15);
+    --reset-btn-hover: rgba(255, 255, 255, 0.25);
+    --navbar-bg: rgba(15, 23, 42, 0.8);
+    --bg-input: rgba(15, 23, 42, 0.6);
+    --bg-result: rgba(0, 0, 0, 0.4);
+}
+
+[data-theme="light"] {
+    --bg-main: #F8FAFC;
+    --bg-gradient: radial-gradient(circle at top right, #E2E8F0, #F8FAFC 50%);
+    --bg-card: rgba(255, 255, 255, 0.9);
+    --accent: #4F46E5;
+    --accent-glow: rgba(79, 70, 229, 0.2);
+    --text-main: #000000;
+    --text-muted: #64748B;
+    --glass-border: rgba(0, 0, 0, 0.08);
+    --reset-btn-bg: rgba(0, 0, 0, 0.05);
+    --reset-btn-hover: rgba(0, 0, 0, 0.1);
+    --navbar-bg: rgba(255, 255, 255, 0.9);
+    --bg-input: rgba(0, 0, 0, 0.05);
+    --bg-result: rgba(0, 0, 0, 0.05);
+}
+
+body {
+    background: var(--bg-gradient);
+    background-attachment: fixed;
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+    opacity: 0.03;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.navbar-futuristic {
+    background: var(--navbar-bg);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--glass-border);
+    padding: 1rem 0;
+    margin-bottom: 3rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.theme-toggle-btn {
+    background: var(--reset-btn-bg);
+    border: 1px solid var(--glass-border);
+    color: var(--text-main);
+    padding: 0.5rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.theme-toggle-btn:hover {
+    background: var(--reset-btn-hover);
+    transform: rotate(15deg);
+}
+
+.nav-brand-glitch {
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-shadow: 0 0 15px var(--accent-glow);
+    font-size: 1.5rem;
+}
+
+.exercise-card {
+    background: var(--bg-card);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+    height: 100%;
+    padding: 1.5rem;
+}
+
+.exercise-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent);
+    box-shadow: 0 0 30px var(--accent-glow);
+}
+
+.card-title {
+    font-weight: 700;
+    color: var(--accent);
+    border-bottom: 1px solid var(--glass-border);
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+}
+
+.form-control, .form-select {
+    background: var(--bg-input);
+    border: 1px solid var(--glass-border);
+    color: var(--text-main) !important;
+    border-radius: 10px;
+    padding: 0.75rem 1.2rem;
+    transition: all 0.3s;
+}
+
+.form-control:focus, .form-select:focus {
+    background: var(--bg-input);
+    border-color: var(--accent);
+    box-shadow: 0 0 0 0.25rem var(--accent-glow);
+}
+
+.btn-primary-custom {
+    background: linear-gradient(135deg, var(--accent), #4f46e5);
+    border: none;
+    color: white;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 0.75rem 1.5rem;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-primary-custom:hover {
+    box-shadow: 0 0 20px var(--accent-glow);
+    transform: scale(1.02);
+    color: white;
+}
+
+.btn-reset-custom {
+    background: var(--reset-btn-bg);
+    border: 1px solid var(--glass-border);
+    color: var(--text-main);
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 0.6rem 1.2rem;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+.btn-reset-custom:hover {
+    background: var(--reset-btn-hover);
+    border-color: rgba(255, 255, 255, 0.4);
+    color: var(--text-main);
+    transform: scale(1.01);
+}
+
+.result-container {
+    background: var(--bg-result);
+    border-radius: 14px;
+    padding: 1.2rem;
+    margin-top: 1.5rem;
+    border-left: 4px solid var(--accent);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    animation: slideIn 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+    color: var(--text-main);
+}
+
+@keyframes slideIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.text-accent {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.text-danger {
+    color: #ff4d4d !important;
+    text-shadow: 0 0 10px rgba(255, 77, 77, 0.3);
+}
+
+.text-success {
+    color: var(--success) !important;
+    text-shadow: 0 0 10px var(--success-glow);
+}
+
+.text-warning {
+    color: var(--warning) !important;
+    text-shadow: 0 0 10px rgba(245, 158, 11, 0.3);
+}
+
+
+/* --- Global Visibility Fixes --- */
+* {
+    color-scheme: light dark;
+}
+
+h1, h2, h3, h4, h5, h6, p, span, label, input, select, textarea, button {
+    color: var(--text-main);
+}
+
+.text-muted {
+    color: var(--text-muted) !important;
+}
+
+.footer-glow {
+    text-align: center;
+    padding: 2.5rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    opacity: 0.7;
+    border-top: 1px solid var(--glass-border);
+    margin-top: 4rem;
+}
+
+::placeholder {
+    color: var(--text-muted) !important;
+    opacity: 0.6;
+}
+
+

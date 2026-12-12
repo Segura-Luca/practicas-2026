@@ -1,0 +1,13 @@
+{
+  "name": "tp-js-punto4",
+  "version": "1.0.0",
+  "description": "Servidor independiente para Punto 4: API Académica Alumnos",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

@@ -1,0 +1,92 @@
+.counter-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  padding: 40px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: var(--shadow);
+  text-align: center;
+  animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.counter-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 32px;
+  color: var(--text-color);
+  opacity: 0.9;
+}
+
+.counter-display {
+  font-size: 6rem;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 40px;
+  background: linear-gradient(135deg, var(--text-color), #888);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: all 0.3s ease;
+  font-variant-numeric: tabular-nums;
+}
+
+.counter-display.positive {
+  background: linear-gradient(135deg, #10b981, #34d399);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.counter-display.negative {
+  background: linear-gradient(135deg, #ef4444, #f87171);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 12px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+  color: white;
+}
+
+.btn-decrement {
+  background-color: #ef4444;
+  box-shadow: 0 4px 14px 0 rgba(239, 68, 68, 0.39);
+}
+.btn-decrement:hover { background-color: #dc2626; transform: translateY(-2px); }
+.btn-decrement:active { transform: translateY(0); }
+
+.btn-increment {
+  background-color: #10b981;
+  box-shadow: 0 4px 14px 0 rgba(16, 185, 129, 0.39);
+}
+.btn-increment:hover { background-color: #059669; transform: translateY(-2px); }
+.btn-increment:active { transform: translateY(0); }
+
+.btn-reset {
+  background-color: #64748b;
+  box-shadow: 0 4px 14px 0 rgba(100, 116, 139, 0.39);
+}
+.btn-reset:hover { background-color: #475569; transform: translateY(-2px); }
+.btn-reset:active { transform: translateY(0); }
+
+.icon {
+  font-size: 1.2rem;
+  font-weight: bold;
+}

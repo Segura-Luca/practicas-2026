@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Arrays - slice()</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+        <nav class="navbar navbar-futuristic mb-5">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="flex-grow-1 text-center">
+                <span class="nav-brand-glitch">ARRAY.SLICE() EXPLORER</span>
+            </div>
+            <button id="themeToggle" class="theme-toggle-btn" title="Cambiar modo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="row g-4">
+            <!-- Primeros 3 -->
+            <div class="col-md-4">
+                <div class="exercise-card">
+                    <h5 class="card-title">Primeros 3</h5>
+                    <p class="text-muted small">Copia los primeros 3 elementos.</p>
+                    <div id="firstControls" class="mb-3">
+                        <button class="btn btn-primary-custom w-100 mb-2" type="button" id="sliceFirstBtn">Slice (0,3)</button>
+                        <button class="btn btn-reset-custom w-100" type="button" id="resetFirstBtn">Reiniciar</button>
+                    </div>
+                    <div id="firstResult" class="result-container">
+                        Copia: []
+                    </div>
+                </div>
+            </div>
+
+            <!-- Parcial -->
+            <div class="col-md-4">
+                <div class="exercise-card">
+                    <h5 class="card-title">Copia Parcial (2 a 4)</h5>
+                    <p class="text-muted small">Copia desde el índice 2 al 4.</p>
+                    <div id="partialControls" class="mb-3">
+                        <button class="btn btn-primary-custom w-100 mb-2" type="button" id="slicePartialBtn">Slice (2,5)</button>
+                        <button class="btn btn-reset-custom w-100" type="button" id="resetPartialBtn">Reiniciar</button>
+                    </div>
+                    <div id="partialResult" class="result-container">
+                        Copia: []
+                    </div>
+                </div>
+            </div>
+
+            <!-- Últimos 3 -->
+            <div class="col-md-4">
+                <div class="exercise-card">
+                    <h5 class="card-title">Últimos 3</h5>
+                    <p class="text-muted small">Obtiene los últimos 3 elementos.</p>
+                    <div id="lastControls" class="mb-3">
+                        <button class="btn btn-primary-custom w-100 mb-2" type="button" id="sliceLastBtn">Slice (-3)</button>
+                        <button class="btn btn-reset-custom w-100" type="button" id="resetLastBtn">Reiniciar</button>
+                    </div>
+                    <div id="lastResult" class="result-container">
+                        Copia: []
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-5">
+            <div class="exercise-card text-center">
+                <h6 class="text-accent mb-2">ARRAY ORIGINAL</h6>
+                <code class="text-success">números: [10, 20, 30, 40, 50, 60] · películas: ["Inception", "Matrix", "Interstellar", "Gladiator", "Avatar", "Titanic"]</code>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-glow">
+        Academic Project &copy; 2026 | JavaScript Array Methods
+    </footer>
+
+    <script type="module" src="../scripts/main.js"></script>
+</body>
+</html>

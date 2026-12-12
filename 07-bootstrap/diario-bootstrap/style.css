@@ -1,0 +1,94 @@
+:root {
+    --nexo-principal: #2C3E50;
+    --nexo-resaltado: #3A506B;
+    --nexo-importante: #C0392B;
+    --nexo-fondo: #F4F6F7;
+    --nexo-texto: #333333;
+}
+
+body {
+    background-color: var(--nexo-fondo);
+    color: var(--nexo-texto);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/* Ajuste de desplazamiento para que el navbar no tape los títulos */
+[id] {
+    scroll-margin-top: 160px;
+}
+
+/* Espaciado extra para las secciones */
+section {
+    padding-top: 20px;
+}
+
+.bg-nexo-principal {
+    background-color: var(--nexo-principal) !important;
+}
+
+.text-nexo-principal {
+    color: var(--nexo-principal) !important;
+}
+
+.bg-nexo-importante {
+    background-color: var(--nexo-importante) !important;
+}
+
+.text-nexo-importante {
+    color: var(--nexo-importante) !important;
+}
+
+.btn-nexo {
+    background-color: var(--nexo-principal);
+    color: white;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-nexo:hover {
+    background-color: var(--nexo-resaltado);
+    color: rgb(240, 237, 237);
+}
+
+.card {
+    border: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.nav-link {
+    color: rgb(238, 232, 232) !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #bdc3c7 !important;
+}
+
+.categoria-noticia {
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: var(--nexo-importante);
+}
+
+.pie-pagina {
+    background-color: var(--nexo-principal);
+    color: rgb(236, 231, 231);
+    padding: 3rem 0;
+}
+
+.titulo-noticia {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+.contenido-noticia {
+    color: #444;
+}

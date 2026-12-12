@@ -1,0 +1,130 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fuerte caída en las importaciones - Nexo</title>
+    <link rel="stylesheet" href="../style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <style>
+        .contenido-noticia {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .noticia-encabezado {
+            margin-bottom: 30px;
+        }
+        .noticia-encabezado .categoria {
+            font-size: 1rem;
+        }
+        .noticia-encabezado h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            line-height: 1.2;
+            margin: 15px 0;
+            color: var(--color-primario);
+        }
+        .noticia-meta {
+            color: #666;
+            font-size: 0.9rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+        .imagen-principal-noticia {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .cuerpo-noticia {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #333;
+        }
+        .cuerpo-noticia p {
+            margin-bottom: 20px;
+        }
+        .boton-volver {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 10px 20px;
+            background-color: var(--color-primario);
+            color: white;
+            border-radius: 4px;
+            font-weight: 700;
+        }
+        .boton-volver:hover {
+            background-color: var(--color-hover-celeste);
+        }
+        @media (max-width: 768px) {
+            .noticia-encabezado h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="encabezado-superior">
+            <span class="fecha">Jueves, 19 de Marzo, 2026</span>
+            <div class="iconos-sociales">
+                <a href="#">FB</a>
+                <a href="#">TW</a>
+                <a href="#">IG</a>
+            </div>
+        </div>
+        <div class="contenedor-logo">
+            <a href="../index.html"><h1>NEXO</h1></a>
+            <p class="eslogan">Información que nos conecta</p>
+        </div>
+    </header>
+
+    <main class="contenido-noticia">
+        <article>
+            <div class="noticia-encabezado">
+                <span class="categoria">MERCADOS</span>
+                <h1>Fuerte caída en las importaciones</h1>
+                <div class="noticia-meta">
+                    <span>Por Redacción Nexo</span> | <span>19 de Marzo, 2026</span>
+                </div>
+            </div>
+
+            <img src="https://www.lanacion.com.ar/resizer/v2/hubo-una-gran-baja-de-importaciones-en-4PPDSCJBMJGRHGOEFLSRGRQMTA.jpg?auth=faab63d91edf6571e6d9a528075e15ff9f989221067c5fef03e78fda39442999&width=880&height=586&quality=70&smart=true" 
+                 alt="Importaciones" class="imagen-principal-noticia">
+
+            <div class="cuerpo-noticia">
+                <p><strong>Los últimos datos oficiales de la balanza comercial muestran una caída significativa en el ingreso de bienes del exterior, especialmente en el rubro de bienes de capital e insumos industriales.</strong></p>
+                
+                <p>Según el informe mensual, la caída en las importaciones alcanzó un 25% interanual en el último mes. Esta tendencia refleja tanto el enfriamiento de la actividad económica como el impacto de las restricciones vigentes para el acceso a divisas.</p>
+
+                <p>Analistas económicos advierten que, si bien esta caída ayuda a mantener el superávit comercial, también podría generar dificultades en la producción nacional que depende de componentes importados.</p>
+
+                <p>"Es una espada de doble filo", explicó un consultor privado. "Por un lado, se ahorran dólares necesarios para las reservas, pero por el otro, se frena la inversión productiva necesaria para el crecimiento genuino".</p>
+
+                <p>Desde el sector industrial, se ha manifestado preocupación por la falta de ciertos insumos críticos que ya están empezando a escasear en algunas cadenas de valor.</p>
+            </div>
+
+            <a href="../index.html" class="boton-volver">← Volver al inicio</a>
+        </article>
+    </main>
+
+    <footer>
+        <div class="contenido-footer">
+            <div class="logo-footer">
+                <h2>NEXO</h2>
+                <p>El diario digital que nos une.</p>
+            </div>
+            <div class="enlaces-footer"><ul><li><a href="../index.html">Inicio</a></li><li><a href="https://wa.me/5492233052029" target="_blank">Contacto</a></li></ul></div><div class="suscripcion-footer"><p>¿Tienes una noticia? Cuéntanos.</p><a href="https://wa.me/5492233052029" target="_blank" class="boton-contacto-footer">Enviar mensaje</a></div>
+        </div>
+        <div class="pie-inferior">
+            <p>&copy; 2026 Nexo. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

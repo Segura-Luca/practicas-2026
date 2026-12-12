@@ -1,0 +1,85 @@
+/**
+ * Estilos Personalizados - TP JavaScript y APIs
+ * Soporte completo para Modo Claro y Modo Oscuro mediante variables CSS e interfaz de Bootstrap
+ */
+
+:root {
+    --transition-speed: 0.3s;
+    --card-hover-translate: -5px;
+}
+
+/* Transiciones globales para cambio de tema suave */
+body {
+    font-family: 'Outfit', sans-serif;
+    transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease;
+}
+
+.navbar-custom {
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.85) !important;
+    transition: background-color var(--transition-speed) ease;
+}
+
+[data-bs-theme="dark"] .navbar-custom {
+    background-color: rgba(33, 37, 41, 0.85) !important;
+}
+
+.brand-icon {
+    font-size: 1.75rem;
+}
+
+/* Efectos en las tarjetas y contenedores */
+.hero-card, .form-card, .user-card, .student-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.user-card:hover, .student-card:hover {
+    transform: translateY(var(--card-hover-translate));
+}
+
+.glow-bg {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, rgba(13,110,253,0.15) 0%, rgba(0,0,0,0) 70%);
+    top: -50px;
+    right: -50px;
+    z-index: 0;
+}
+
+/* Texto degradado para títulos */
+.text-gradient {
+    background: linear-gradient(135deg, #0d6efd 0%, #0dcaf0 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Animaciones de aparición de secciones */
+.fade-in {
+    animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Estilos de caja de búsqueda */
+.search-box {
+    background-color: var(--bs-body-bg);
+}
+
+.search-box input:focus {
+    box-shadow: none;
+}
+
+/* Personalización del ID en el modal */
+.id-display-box {
+    border-style: dashed !important;
+}

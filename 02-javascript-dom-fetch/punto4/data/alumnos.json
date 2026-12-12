@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "nombre": "Ana García",
+        "email": "ana.garcia@email.com",
+        "curso": "JavaScript Avanzado",
+        "promedio": 9.5,
+        "estado": "Aprobado"
+    },
+    {
+        "id": 2,
+        "nombre": "Carlos Pérez",
+        "email": "carlos.perez@email.com",
+        "curso": "Node.js Backend",
+        "promedio": 8.8,
+        "estado": "Aprobado"
+    },
+    {
+        "id": 3,
+        "nombre": "María Rodríguez",
+        "email": "maria.r@email.com",
+        "curso": "React & Redux",
+        "promedio": 7.2,
+        "estado": "En Curso"
+    },
+    {
+        "id": 4,
+        "nombre": "Juan López",
+        "email": "juan.l@email.com",
+        "curso": "Bases de Datos",
+        "promedio": 9.0,
+        "estado": "Aprobado"
+    },
+    {
+        "id": 5,
+        "nombre": "Lucía Fernández",
+        "email": "lucia.f@email.com",
+        "curso": "Diseño UX/UI",
+        "promedio": 8.4,
+        "estado": "Aprobado"
+    },
+    {
+        "id": 6,
+        "nombre": "Martín Gómez",
+        "email": "martin.g@email.com",
+        "curso": "Python Data Science",
+        "promedio": 6.5,
+        "estado": "En Curso"
+    }
+]

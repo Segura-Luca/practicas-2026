@@ -1,0 +1,13 @@
+{
+  "name": "tp-js-punto1",
+  "version": "1.0.0",
+  "description": "Servidor independiente para Punto 1: API Externa (Nombres y Emails)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morena Rial: detalles de su nueva vida - Nexo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .navbar-brand { font-family: 'Playfair Display', serif; letter-spacing: 2px; }
+    </style>
+</head>
+<body class="bg-light">
+
+    <!-- Header / Navbar fijo -->
+    <nav class="navbar navbar-expand-lg bg-nexo-principal navbar-dark sticky-top">
+        <div class="container">
+            <!-- fs-1: Tamaño de logo responsivo -->
+            <a class="navbar-brand mx-auto fs-1" href="../index.html">NEXO</a>
+            <!-- Botón de Contacto en páginas de noticias -->
+            <button type="button" class="btn btn-outline-light ms-2" data-bs-toggle="modal" data-bs-target="#modalContacto">
+                Contacto
+            </button>
+        </div>
+    </nav>
+
+    <!-- Contenido responsivo con utilidades de espaciado (p-3 p-md-5) -->
+    <article class="container my-5 bg-white p-3 p-md-5 rounded shadow-sm">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <span class="categoria-noticia text-nexo-importante">Espectáculos</span>
+                <!-- display-3: Título responsivo de Bootstrap -->
+                <h1 class="titulo-noticia display-3 mb-4">Morena Rial: detalles de su nueva vida</h1>
+                
+                <!-- img-fluid: Imagen adaptada al ancho del contenedor -->
+                <img src="https://www.lanacion.com.ar/resizer/v2/morena-rial-ahora-goza-del-beneficio-del-arresto-4ZE6UHNTY5D6PF2O2AMVTOOAXM.jpg?auth=238998db203e50c369f75d87c25c7ca72620a4c58f572e9e4307fce40789a908&width=800&height=500&quality=70&smart=true" class="img-fluid rounded mb-4 w-100" alt="Morena Rial">
+                
+                <!-- fs-5: Tipografía de cuerpo de texto optimizada -->
+                <div class="contenido-noticia fs-5 lh-lg">
+                    <p class="fw-bold">La hija de Jorge Rial rompió el silencio y compartió cómo vive este presente alejada de los medios tradicionales.</p>
+                    <p>Morena Rial vuelve a ser noticia, pero esta vez por un cambio radical en su estilo de vida. En una entrevista exclusiva, la mediática contó detalles sobre su situación actual, sus proyectos laborales y su relación con su familia.</p>
+                    <p>"He pasado por momentos muy difíciles, pero hoy estoy enfocada en mi bienestar y el de mi hijo", expresó Morena. La joven también se refirió a sus nuevos emprendimientos en redes sociales y sus planes para el futuro cercano.</p>
+                    <p>A pesar de las controversias constantes, Morena se muestra decidida a dejar atrás el pasado y construir una nueva etapa en su vida personal y profesional.</p>
+                </div>
+
+                <div class="mt-5 border-top pt-4">
+                    <a href="../index.html" class="btn btn-nexo">Volver al inicio</a>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <footer class="pie-pagina mt-5">
+        <div class="container text-center">
+            <h2 class="navbar-brand text-white fs-1">NEXO</h2>
+            <p>&copy; 2026 Diario NEXO. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Pop-up (Modal) de Contacto -->
+    <div class="modal fade" id="modalContacto" tabindex="-1" aria-labelledby="modalContactoLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-white shadow-lg">
+                <div class="modal-header bg-primary text-white border-0">
+                    <h5 class="modal-title titulo-principal" id="modalContactoLabel">Contáctanos</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4 bg-light">
+                    <!-- Nuevo formulario de Bootstrap solicitado -->
+                    <form class="row g-3 needs-validation" novalidate> 
+                        <div class="col-md-6"> 
+                            <label for="validationCustom01" class="form-label">Nombre</label> 
+                            <input type="text" class="form-control" id="validationCustom01" placeholder="Ej: Juan" required> 
+                            <div class="valid-feedback"> 
+                                ¡Se ve bien! 
+                            </div> 
+                            <div class="invalid-feedback">
+                                Por favor, ingresa tu nombre.
+                            </div>
+                        </div> 
+                        <div class="col-md-6"> 
+                            <label for="validationCustom02" class="form-label">Apellido</label> 
+                            <input type="text" class="form-control" id="validationCustom02" placeholder="Ej: Pérez" required> 
+                            <div class="valid-feedback"> 
+                                ¡Se ve bien! 
+                            </div> 
+                            <div class="invalid-feedback">
+                                Por favor, ingresa tu apellido.
+                            </div>
+                        </div> 
+                        <div class="col-md-6"> 
+                            <label for="validationCustomUsername" class="form-label">Nombre de usuario</label> 
+                            <div class="input-group has-validation"> 
+                                <span class="input-group-text" id="inputGroupPrepend">@</span> 
+                                <input type="text" class="form-control" id="validationCustomUsername" aria-describedby="inputGroupPrepend" placeholder="usuario123" required> 
+                                <div class="invalid-feedback"> 
+                                    Por favor, elige un nombre de usuario. 
+                                </div> 
+                            </div> 
+                        </div> 
+                        <div class="col-md-12"> 
+                            <label for="validationCustomEmail" class="form-label">Correo electrónico</label> 
+                            <input type="email" class="form-control" id="validationCustomEmail" placeholder="ejemplo@correo.com" required> 
+                            <div class="invalid-feedback"> 
+                                Por favor, ingresa un correo electrónico válido. 
+                            </div> 
+                        </div> 
+                        <div class="col-12"> 
+                            <div class="form-check"> 
+                                <input class="form-check-input" type="checkbox" value="" id="invalidCheck" required> 
+                                <label class="form-check-label" for="invalidCheck"> 
+                                    Acepto los términos y condiciones 
+                                </label> 
+                                <div class="invalid-feedback"> 
+                                    Debes aceptar antes de enviar. 
+                                </div> 
+                            </div> 
+                        </div> 
+                        <div class="col-12 text-end"> 
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                            <button class="btn btn-primary" type="submit">Enviar formulario</button> 
+                        </div> 
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Script minimalista para validación de Bootstrap -->
+    <script>
+        (function () {
+            'use strict'
+            var forms = document.querySelectorAll('.needs-validation')
+            Array.prototype.slice.call(forms).forEach(function (form) {
+                form.addEventListener('submit', function (event) {
+                    if (!form.checkValidity()) {
+                        event.preventDefault()
+                        event.stopPropagation()
+                    }
+                    form.classList.add('was-validated')
+                }, false)
+            })
+        })()
+    </script>
+</body>
+</html>

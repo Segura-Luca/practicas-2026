@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Arrays - splice()</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+        <nav class="navbar navbar-futuristic mb-5">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="flex-grow-1 text-center">
+                <span class="nav-brand-glitch">ARRAY.SPLICE() EXPLORER</span>
+            </div>
+            <button id="themeToggle" class="theme-toggle-btn" title="Cambiar modo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="row g-4">
+            <!-- Eliminar -->
+            <div class="col-md-4">
+                <div class="exercise-card">
+                    <h5 class="card-title">Eliminar desde Pos. 1</h5>
+                    <p class="text-muted small">Elimina 1 elemento desde el índice 1.</p>
+                    <div id="removeControls" class="mb-3">
+                        <button class="btn btn-primary-custom w-100 mb-2" type="button" id="removeBtn">Splice Delete</button>
+                        <button class="btn btn-reset-custom w-100" type="button" id="resetRemoveBtn">Reiniciar</button>
+                    </div>
+                    <div id="removeResult" class="result-container">
+                        Array: ["A", "B", "C", "D"]
+                    </div>
+                </div>
+            </div>
+
+            <!-- Insertar -->
+            <div class="col-md-4">
+                <div class="exercise-card">
+                    <h5 class="card-title">Insertar en Pos. 2</h5>
+                    <p class="text-muted small">Inserta "X" en el índice 2.</p>
+                    <div id="insertControls" class="mb-3">
+                        <button class="btn btn-primary-custom w-100 mb-2" type="button" id="insertBtn">Splice Insert</button>
+                        <button class="btn btn-reset-custom w-100" type="button" id="resetInsertBtn">Reiniciar</button>
+                    </div>
+                    <div id="insertResult" class="result-container">
+                        Array: [1, 2, 3, 4]
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reemplazar -->
+            <div class="col-md-4">
+                <div class="exercise-card">
+                    <h5 class="card-title">Reemplazar 2 Colores</h5>
+                    <p class="text-muted small">Personaliza posiciones y colores.</p>
+                    <div id="replaceControls" class="mb-3">
+                        <div class="row g-2 mb-2">
+                            <div class="col-6">
+                                <input type="number" id="replacePos1" class="form-control">
+                            </div>
+                            <div class="col-6">
+                                <input type="text" id="replaceColor1" class="form-control">
+                            </div>
+                        </div>
+                        <div class="row g-2 mb-2">
+                            <div class="col-6">
+                                <input type="number" id="replacePos2" class="form-control">
+                            </div>
+                            <div class="col-6">
+                                <input type="text" id="replaceColor2" class="form-control">
+                            </div>
+                        </div>
+                        <button class="btn btn-primary-custom w-100 mb-2" type="button" id="replaceBtn">Splice Replace</button>
+                        <button class="btn btn-reset-custom w-100" type="button" id="resetReplaceBtn">Reiniciar</button>
+                    </div>
+                    <div id="replaceResult" class="result-container">
+                        Colores: ["Rojo", "Verde", "Azul", "Gris"]
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-glow">
+        Academic Project &copy; 2026 | JavaScript Array Methods
+    </footer>
+
+    <script type="module" src="../scripts/main.js"></script>
+</body>
+</html>

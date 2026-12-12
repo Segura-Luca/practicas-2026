@@ -1,0 +1,97 @@
+.business-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  width: 100%;
+  max-width: 400px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.business-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px 0 rgba(31, 38, 135, 0.25);
+}
+
+.card-header {
+  height: 120px;
+  background: linear-gradient(135deg, var(--primary-color), #c084fc);
+  position: relative;
+}
+
+.avatar-wrapper {
+  position: absolute;
+  bottom: -40px;
+  left: 32px;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  padding: 4px;
+  background: var(--bg-color);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: background-color 0.4s ease;
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 56px 32px 32px 32px;
+  text-align: left;
+}
+
+.name {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: var(--text-color);
+}
+
+.last-name {
+  font-weight: 300;
+}
+
+.profession {
+  font-size: 1.1rem;
+  color: var(--primary-color);
+  font-weight: 500;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text-color);
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+  opacity: 0.8;
+}
+
+.contact-link:hover {
+  background-color: var(--border-color);
+  opacity: 1;
+}
+
+.icon {
+  font-size: 1.2rem;
+}

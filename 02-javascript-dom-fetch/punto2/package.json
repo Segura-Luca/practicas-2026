@@ -1,0 +1,13 @@
+{
+  "name": "tp-js-punto2",
+  "version": "1.0.0",
+  "description": "Servidor independiente para Punto 2: Formulario Registro POST",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

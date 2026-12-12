@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Arrays - map()</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-futuristic mb-5">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="flex-grow-1 text-center">
+                <span class="nav-brand-glitch">ARRAY.MAP() EXPLORER</span>
+            </div>
+            <button id="themeToggle" class="theme-toggle-btn" title="Cambiar modo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="exercise-card">
+                    <h5 class="card-title">Multiplicar por 3</h5>
+                    <p class="text-muted small">Números separados por comas.</p>
+                    <div class="mb-3">
+                        <input type="text" class="form-control mb-2" id="numInput" placeholder="Ej: 1, 2, 3">
+                        <button class="btn btn-primary-custom w-100 mb-2" type="button" id="multiplyBtn">map(n => n * 3)</button>
+                        <button class="btn btn-reset-custom w-100 mb-2" type="button" id="resetMultiplyBtn">Reiniciar</button>
+                    </div>
+                    <div id="multiplyResult" class="result-container">Resultado: []</div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="exercise-card">
+                    <h5 class="card-title">Nombres en mayúsculas</h5>
+                    <p class="text-muted small">Nombres separados por comas.</p>
+                    <div class="mb-3">
+                        <input type="text" class="form-control mb-2" id="nameInput" placeholder="Ej: ana, luis">
+                        <button class="btn btn-primary-custom w-100 mb-2" type="button" id="upperBtn">map(toUpperCase)</button>
+                        <button class="btn btn-reset-custom w-100 mb-2" type="button" id="resetUpperBtn">Reiniciar</button>
+                    </div>
+                    <div id="upperResult" class="result-container">Resultado: []</div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="exercise-card">
+                    <h5 class="card-title">Precios con IVA</h5>
+                    <p class="text-muted small">Precios separados por comas (IVA 21%).</p>
+                    <div class="mb-3">
+                        <input type="text" class="form-control mb-2" id="priceInput" placeholder="Ej: 100, 250">
+                        <button class="btn btn-primary-custom w-100 mb-2" type="button" id="ivaBtn">map(calcular IVA)</button>
+                        <button class="btn btn-reset-custom w-100 mb-2" type="button" id="resetIvaBtn">Reiniciar</button>
+                    </div>
+                    <div id="ivaResult" class="result-container">Resultado: -</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-5">
+            <div class="exercise-card text-center">
+                <h6 class="text-accent mb-2">DATOS</h6>
+                <code class="text-success">Ingresá tus propios valores separados por comas</code>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-glow">
+        Academic Project &copy; 2026 | JavaScript Array Methods
+    </footer>
+
+    <script type="module" src="../scripts/main.js"></script>
+</body>
+</html>
